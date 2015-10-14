@@ -1,0 +1,1 @@
+Welcome to the Magnet Wiki where you'll find lots of additional information about this project and answers to the most frequently asked questions.
