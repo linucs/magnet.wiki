@@ -30,10 +30,10 @@ Upon fetching and filtering, contents are then distributed to a number of output
 ## Getting started
 Magnet is conceptually a pretty simple application, but needs a number of supporting services to run:
 - A relational database, used to store users' credentials and collections metadata: MySQL 5 is the platform used both in development and production deployments. That said, any RDBMs supported by ActiveRecord should work out of the box (no custom queries in the code, as far as I can remember)
-- Redis, used to execute asynchronous jobs: Magnet uses Sidekiq for async job processing, and SideTiq for batch scheduling
+- Redis, used to execute asynchronous jobs: Magnet uses Sidekiq for async job processing, and Sidekiq-Cron for batch scheduling
 - MongoDB, used to store the actual posts fetched from the various channels (feeds): MongoDB 3.2 is the platform used both in development and production deployments, right now. That said, MongoDB 2.6 is the minimum supported (tested) version, since posts belonging to each *content collection* are stored in a separate MongoDB collection, to avoid locking and keep indexes as small as possible
 - Elasticsearch, optionally used to index posts and perform *queries-at-speed-of-light*: this is entirely optional, and is useful in cases of heavy manual content moderation, to speed up full-text queries against a large number of contents
 - Logstash, optionally used to centralize logs: this is entirely optional as well, VERY useful when installing multiple Magnet nodes working in parallel
 
 ---
-Next: [Basic setup](https://github.com/develon/magnet/wiki/1.-Basic-setup)
+Next: [Basic setup](https://github.com/linucs/magnet/wiki/1.-Basic-setup)
